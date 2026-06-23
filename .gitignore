@@ -1,0 +1,11 @@
+# PDFs oficiales ICFES (uso local, no subir por tamano y derechos de autor)
+*.pdf
+
+# Archivos temporales de desarrollo
+check.txt
+encoding_check.txt
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.log
